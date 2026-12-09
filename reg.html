@@ -1,0 +1,112 @@
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+<h1>STUDENT REGISTRATION FORM</h1>
+<form>
+<h3>Personal Information</h3>
+<table cellpadding="5">
+
+<tr>
+<td>First Name:</td>
+<td><input type="text" name="fname"></td>
+</tr>
+<tr>
+<td>Last Name:</td>
+<td><input type="text" name="lname"></td>
+</tr>
+<tr>
+<td>Email Address:</td>
+<td><input type="email" name="email"></td>
+</tr>
+<tr>
+<td>Phone Number:</td>
+<td><input type="tel" name="phone"></td>
+</tr>
+<tr>
+<td>Date of Birth:</td>
+<td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td><textarea rows="4" cols="60"></textarea></td>
+</tr>
+</table>
+<br><br>
+
+<p><b>Courses Interested in:</b></p>
+<input type="checkbox"> Computer Science<br>
+<input type="checkbox"> Information Technology<br>
+<input type="checkbox"> Data Science<br>
+<input type="checkbox"> Artificial Intelligence<br>
+<input type="checkbox"> Cyber Security<br>
+<input type="checkbox"> Other
+<br><br>
+
+<b>Year of Study:</b>
+<br>
+<input type="radio" name="year"> 1st Year<br>
+<input type="radio" name="year"> 2nd Year<br>
+<input type="radio" name="year"> 3rd Year<br>
+<br><br>
+
+<b>Department:</b>
+<select>
+<option>-- Select Department --</option>
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Artificial Intelligence</option>
+<option>Cognitive Science</option>
+<option>Data Science</option>
+</select>
+<br><br>
+
+<b>Upload Photo:</b>
+<input type="file" accept="image/png,image/jpeg">
+<br><br>
+
+<h3>Account Information</h3>
+<table cellpadding="5">
+<tr>
+<td>Username:</td>
+<td><input type="text" name="username"></td>
+</tr>
+<tr>
+<td>Password:</td>
+<td><input type="password" name="password"></td>
+</tr>
+<tr>
+<td>Confirm Password:</td>
+<td><input type="password" name="confirm"></td>
+</tr>
+</table><br>
+
+<input type="checkbox">I agree to the
+  <a href="#">Terms and Conditions</a>
+and
+<a href="#">Privacy Policy</a>.
+<br><br>
+
+<input type="submit" value="Submit Registration">
+<input type="reset" value="Reset Form">
+<input type="button" value="Custom Button">
+<br><br>
+
+Already have an account?
+<a href="#">Login here</a>
+
+</form>
+
+</body>
+</html>
