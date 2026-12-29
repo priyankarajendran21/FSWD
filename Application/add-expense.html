@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Expense - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>💰 Expense Tracker</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="add-expense.html">Add Expense</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="reports.html">Reports</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Add New Expense</h1>
+
+    <div class="form-card">
+        <form action="#" method="get">
+
+            <label>Expense Title</label>
+            <input type="text"
+                   placeholder="Enter expense name"
+                   required>
+
+            <label>Amount (₹)</label>
+            <input type="number"
+                   placeholder="Enter amount"
+                   min="1"
+                   required>
+
+            <label>Category</label>
+            <select required>
+                <option value="">Select Category</option>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Education</option>
+                <option>Entertainment</option>
+                <option>Other</option>
+            </select>
+
+            <label>Date</label>
+            <input type="date" required>
+
+            <label>Description</label>
+            <textarea rows="4"
+                placeholder="Enter description"></textarea>
+
+            <button type="submit" class="btn">
+                Save Expense
+            </button>
+
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>Personal Expense Tracker | 2026</p>
+</footer>
+
+</body>
+</html>
